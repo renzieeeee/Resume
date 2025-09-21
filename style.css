@@ -1,0 +1,86 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+body {
+  background-color: rgba(16, 23, 32, 0.2);
+}
+#resume {
+  max-width: 768px;
+  margin: auto;
+  margin-top: 5px;
+  display: grid;
+  grid-template-columns: 2fr 3fr;
+  grid-template-rows: 1fr 5fr;
+  grid-template-areas:
+  "top-left right"
+  "left right";
+  grid-gap: 0 0;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 5px 5px 15px #101720;
+}
+#picture img {
+  width: 120px;
+  height: 120px;
+}
+#top-left {
+  grid-area: top-left;
+  background-color: #101720;
+}
+#picture {
+  width: fit-content;
+  margin: auto;
+  top: 50%;
+  position: relative;
+  border: 5px solid white;
+  border-radius: 50px;
+  overflow: hidden;
+  background: #fff;
+}
+#left {
+  grid-area: left;
+  background-color: #101720;
+  color: #fff;
+  text-align: center;
+}
+#name {
+  margin: 80px auto 10px auto;
+  font-size: 22px;
+}
+#profession {
+  margin-top: 10px;
+  font-size: 20px;
+  font-style: italic;
+}
+.left, .right {
+  width: 80%;
+  text-align: left;
+  margin: auto;
+  margin-top: 20px;
+  line-height: 1.6;
+  letter-spacing: 1px;
+}
+.left h2, .right h2 {
+  font-size: 18px;
+  margin-bottom: 10px;
+  border-bottom: 3px solid white;
+  width: fit-content;
+}
+.left p, .right p {
+  font-size: 16px;
+}
+.left span, .right span {
+  font-weight: 600;
+}
+#skills {
+  margin-bottom: 10px;
+}
+#right {
+  grid-area: right;
+  background-color: #fff;
+}
+.right h2 {
+border-bottom: 3px solid #000;
+}
